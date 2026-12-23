@@ -22,10 +22,7 @@
     <h1>Bible Words Reader</h1>
     <p class="tagline">Read the Bible in Greek, Hebrew and Aramaic — one word at a time.</p>
 
-    <!-- TODO(owner): replace this placeholder with Apple's official
-         "Download on the App Store" badge linking to the apps.apple.com URL
-         once the app is live. -->
-    <span class="store-badge">Coming soon to the App Store</span>
+    <a class="store-badge" href="https://apps.apple.com/app/id6748781792">Get it on the App Store</a>
 
     <nav aria-label="Sections">
       <a href="#help">Get help</a>
@@ -40,10 +37,17 @@
     <p>
       Bible Words Reader is an iPhone app for reading the Greek New Testament and
       the Hebrew and Aramaic Old Testament. Tap any word to see its dictionary
-      form, a short English gloss and its full parsing.
+      form, its meaning and its full parsing. Hebrew words are split into their
+      parts and show what they mean in that verse.
     </p>
     <ul>
-      <li>An optional word-for-word English line under each verse.</li>
+      <li>Search the Greek and Hebrew by spelling, English meaning or
+        Strong&rsquo;s number, or search by grammar, such as every aorist
+        passive participle in Romans.</li>
+      <li>Optional English under each verse: a word-for-word line or the
+        Berean Standard Bible.</li>
+      <li>Reader edition: short glosses for the rare words and the ones you
+        haven&rsquo;t learned yet, so you keep reading.</li>
       <li>Vocabulary lists built from any passage, or from presets such as Greek
         words used more than 100 times, studied with spaced-repetition
         flashcards.</li>
@@ -86,7 +90,9 @@
         The Greek New Testament comes from the Open Greek New Testament
         (OpenGNT), based on the Nestle 1904 text, with glosses from STEP Bible.
         The Hebrew and Aramaic Old Testament, with its word-by-word parsing,
-        comes from the Open Scriptures Hebrew Bible. Full credits and licences
+        comes from the Open Scriptures Hebrew Bible, with meanings in context
+        from MACULA Hebrew and the Cherith Glosses. The optional English is
+        the Berean Standard Bible. Full credits and licences
         are under <a href="#sources">Text sources</a>.
       </p>
     </details>
@@ -95,7 +101,7 @@
       <summary>Does it work offline?</summary>
       <p>
         Yes. The biblical text, dictionary forms, glosses and parsing are all
-        bundled with the app, so reading, word lookups, flashcards, plans, notes
+        bundled with the app, so reading, search, English, word lookups, flashcards, plans, notes
         and bookmarks all work without a connection. You need a connection for iCloud sync
         and links to websites.
       </p>
@@ -107,6 +113,14 @@
         You'll see the word's dictionary form (lemma), a short English gloss and
         its full parsing — part of speech plus tense, voice, mood, person,
         number, gender, case or stem as they apply.
+      </p>
+      <p>
+        For a Hebrew word, the card also splits it into its parts (prefixes
+        such as &ldquo;and&rdquo; or &ldquo;the&rdquo;, the word itself and any
+        suffix) and shows <strong>In this verse</strong>: what the word means
+        right here, which can differ from its usual gloss. Tap
+        <strong>Find more like this</strong> to search for other words in the
+        same form, or other places this word appears in it.
       </p>
     </details>
 
@@ -124,13 +138,90 @@
     </details>
 
     <details>
-      <summary>How do I turn on the word-for-word line?</summary>
+      <summary>How do I show English under each verse?</summary>
       <p>
         It's off by default. In the reader, tap the <strong>Tools</strong>
         button (the grid of four squares), choose <strong>Reader
-        settings</strong>, and switch on <strong>Show wooden
-        translation</strong>. It appears in the <strong>Verse by verse</strong>
-        layout, which you can pick in the same screen.
+        settings</strong>, and switch on <strong>Show English</strong>. Then
+        choose <strong>Wooden</strong> for the word-for-word line or
+        <strong>BSB</strong> for the Berean Standard Bible. English appears in
+        the <strong>Verse by verse</strong> layout, which you can pick in the
+        same screen. On a wide screen, such as an iPhone Duo opened in
+        landscape, <strong>Side-by-side English</strong> puts the English beside
+        the Greek or Hebrew.
+      </p>
+      <p>
+        To check one verse without turning English on, long-press the verse
+        (or tap its number) and choose <strong>English (BSB)</strong>.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I search the Greek and Hebrew?</summary>
+      <p>
+        Tap <strong>Tools</strong> → <strong>Search Greek and Hebrew</strong>.
+        Type a Greek or Hebrew word, an English meaning or a Strong&rsquo;s
+        number such as G3056. Hebrew can be typed in Latin letters too:
+        <em>hesed</em>, <em>chesed</em> and <em>khesed</em> all find
+        חֶסֶד. Accents and vowel points don't need to match.
+      </p>
+    </details>
+
+    <details>
+      <summary>How does search by grammar work?</summary>
+      <p>
+        In Search, type a description such as <em>aorist passive participles
+        in Romans</em> or <em>hiphil of שׁוב</em>, or open the grammar filters
+        and pick part of speech, tense, voice, mood, stem, case, person, number
+        and gender. Results list every matching verse, grouped by book. From a
+        word&rsquo;s card, <strong>Find more like this</strong> starts a grammar
+        search for you.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I go straight to a verse?</summary>
+      <p>
+        In the Library, type a reference in the search field, such as
+        <em>John 3:16</em>, <em>Jn 3</em> or <em>1 Samuel 3</em>, and tap the
+        result.
+      </p>
+    </details>
+
+    <details>
+      <summary>What is Reader edition?</summary>
+      <p>
+        Like a printed reader&rsquo;s edition, it lists short glosses for the
+        harder words in the passage beside the text (or in a strip at the
+        bottom), so you can keep reading without stopping to look words up.
+        Turn it on under <strong>Reader settings</strong>.
+      </p>
+      <p>
+        With <strong>Go by my vocabulary</strong> on (the default), it uses
+        your flashcard progress: words you&rsquo;ve learned are never glossed,
+        and words you&rsquo;re studying always are. Other words are glossed
+        when they&rsquo;re rarer than the limits you set for Greek and Hebrew.
+        Tap the gear in Reader edition to change these.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I hide the Hebrew accent marks?</summary>
+      <p>
+        Yes. In <strong>Reader settings</strong>, under Hebrew, turn on
+        <strong>Hide cantillation</strong>. It hides the accent marks above and
+        below the words and the sof pasuq (׃) at the end of each verse. The
+        vowels stay. The reader also shows maqqef (the short joining line) and
+        paseq between words.
+      </p>
+    </details>
+
+    <details>
+      <summary>Which English translation is included?</summary>
+      <p>
+        The Berean Standard Bible (BSB), which is in the public domain. Where
+        English Bibles number a verse differently from the Hebrew Bible, the
+        English is matched to the Hebrew verse number the app uses.
       </p>
     </details>
 
@@ -150,6 +241,11 @@
         <li><strong>Again</strong> — the word comes back tomorrow and its gaps
           grow more slowly from then on.</li>
       </ul>
+      <p>
+        Once a card is revealed, Hebrew words show their most common meanings
+        in context. <strong>See verse in context</strong> opens the
+        word&rsquo;s verses in their own list.
+      </p>
     </details>
 
     <details>
@@ -331,6 +427,30 @@
     <p>
       We simplified definitions for learners, expanded morphology codes into
       English descriptions and converted the data to the app&rsquo;s format.
+    </p>
+
+    <h3>Hebrew meanings in context, maqqef and paseq</h3>
+    <p>
+      Maqqef and paseq placement, the meanings of Hebrew words in context, and
+      the full spelling of 11 Hebrew words come from MACULA Hebrew Linguistic
+      Datasets, &copy; Biblica, Inc., available at
+      <a href="https://github.com/Clear-Bible/macula-hebrew/">github.com/Clear-Bible/macula-hebrew</a>,
+      licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      The English meanings are the Cherith Glosses for the Hebrew Old Testament
+      by Andi Wu, &copy; 2022 Cherith Analytics, also licensed under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    </p>
+    <p>
+      Changes: matched to the app&rsquo;s Hebrew words, phrasal meanings lightly
+      reworded, and converted to the app&rsquo;s format.
+    </p>
+
+    <h3>English translation</h3>
+    <p>
+      English verses come from the Berean Standard Bible (BSB), dedicated to the
+      public domain &mdash; <a href="https://berean.bible">berean.bible</a>.
+      Changes: where English Bibles number a verse differently from the Hebrew
+      Bible, the English is matched to the Hebrew verse.
     </p>
 
     <p class="muted small">

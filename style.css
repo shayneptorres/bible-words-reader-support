@@ -99,10 +99,11 @@ li + li { margin-top: .3rem; }
   margin-top: 1.25rem;
   padding: .55rem 1.1rem;
   border-radius: 10px;
-  border: 1px dashed var(--text-secondary);
-  color: var(--text-secondary);
+  border: 1px solid var(--accent);
+  color: var(--accent);
   font-size: .9rem;
   font-weight: 600;
+  text-decoration: none;
 }
 
 details { border-top: 1px solid var(--hairline); padding: .9rem 0; }
